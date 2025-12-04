@@ -1,0 +1,1 @@
+A C program that simulates a full game of Generala (a dice game), supporting one or two players. It handles dice rolls, scoring options, turn management, scoreboards, and determines the final winner. The project focuses on structured programming with functions, clear user interaction, and full rule implementation.
